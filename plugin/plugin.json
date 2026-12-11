@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "botdirectory",
+  "version": "1.0.0",
+  "description": "Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.",
+  "author": {
+    "name": "Inbox Zero Inc.",
+    "email": "elie@getinboxzero.com",
+    "url": "https://botdirectory.ai"
+  },
+  "homepage": "https://botdirectory.ai",
+  "repository": "https://github.com/elie222/botdirectory.ai",
+  "license": "MIT",
+  "keywords": [
+    "botdirectory",
+    "bots",
+    "prompts",
+    "agents",
+    "automation",
+    "workflows"
+  ]
+}
