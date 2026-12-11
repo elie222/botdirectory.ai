@@ -1,0 +1,22 @@
+{
+  "name": "botdirectory",
+  "displayName": "botdirectory.ai",
+  "version": "1.0.0",
+  "description": "Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.",
+  "author": {
+    "name": "Inbox Zero Inc.",
+    "email": "elie@getinboxzero.com",
+    "url": "https://botdirectory.ai"
+  },
+  "homepage": "https://botdirectory.ai/developers/",
+  "repository": "https://github.com/elie222/botdirectory.ai",
+  "license": "MIT",
+  "keywords": [
+    "botdirectory",
+    "prompts",
+    "agents",
+    "bots",
+    "mcp"
+  ],
+  "logo": "public/images/bot-directory-favicon-clean.png"
+}

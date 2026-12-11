@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "botdirectory": {
+      "url": "https://api.botdirectory.ai/mcp"
+    }
+  }
+}
