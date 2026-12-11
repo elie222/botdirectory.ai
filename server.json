@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.botdirectory/botdirectory",
+  "title": "botdirectory.ai",
+  "description": "Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.",
+  "repository": {
+    "url": "https://github.com/elie222/botdirectory.ai",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://botdirectory.ai/developers/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.botdirectory.ai/mcp"
+    }
+  ]
+}

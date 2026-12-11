@@ -24,6 +24,8 @@ export const GET: APIRoute = async () => {
 - [Lightweight updates feed](${SITE.url}/updates.json)
 - [OpenAPI 3.1 specification](${SITE.url}/openapi.json)
 - [RFC 9727 API catalog](${SITE.url}/.well-known/api-catalog)
+- [Hosted MCP server (Streamable HTTP)](${API_URL}/mcp)
+- [Agent plugin & skill bundle](${SITE.repoUrl}/tree/main/plugin)
 - [Full JSON feed](${SITE.url}/api/bots.json)
 - [RSS feed](${SITE.url}/rss.xml)
 - [Source repository](${SITE.repoUrl})

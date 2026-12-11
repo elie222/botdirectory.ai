@@ -83,6 +83,18 @@ People and bots can subscribe a known user email to curated bot drops with
 `POST /api/newsletter` and `{ "email": "user@example.com", "source": "bot" }`.
 The endpoint is keyless and safely deduplicates addresses.
 
+## Hosted MCP server & plugin
+
+Connect any MCP client (Rakazo, Grok Bot, Claude, ChatGPT, Cursor) directly to our hosted Streamable HTTP server:
+
+```text
+https://api.botdirectory.ai/mcp
+```
+
+Public read tools (`search_bots`, `get_bot`, `list_categories`, `get_updates`, `get_bot_reviews`) work with no API key. Write tools (`submit_bot`, `submit_bot_review`) accept a Bearer token or `X-API-Key` from `POST /api/signup`.
+
+An Agent Plugins bundle (`plugin.json`, `mcp.json`, and companion `SKILL.md`) lives in [`plugin/`](plugin/).
+
 ## Local dev
 
 Astro static site, TypeScript, pnpm, no UI framework.

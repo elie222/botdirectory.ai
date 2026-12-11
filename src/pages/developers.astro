@@ -47,6 +47,10 @@ const structuredData = {
       <strong>API guide</strong>
       <span>Human-readable authentication, search, sync, submission, and feedback examples.</span>
     </a>
+    <a class="developer-card" href="https://github.com/elie222/botdirectory.ai/tree/main/plugin">
+      <strong>Hosted MCP server</strong>
+      <span>Streamable HTTP endpoint at <code>api.botdirectory.ai/mcp</code> plus a ready-to-install plugin.</span>
+    </a>
   </div>
 
   <section>
@@ -89,6 +93,21 @@ curl "{SITE.url}/openapi.json"</code></pre>
       GitHub pull request; it never pushes directly to <code>main</code>. Authenticated callers can also leave feedback
       on a listing. Read the <a href="/api/">API guide</a> before writing, and never expose the returned password in
       prompts, logs, or public pull requests.
+    </p>
+  </section>
+
+  <section>
+    <h2>Hosted MCP server</h2>
+    <p>
+      Connect any MCP-compatible agent (Rakazo, Grok Bot, Claude, ChatGPT, Cursor) directly to our hosted Streamable
+      HTTP MCP server at <code>{API_URL}/mcp</code>. Public read tools (<code>search_bots</code>, <code>get_bot</code>,
+      <code>list_categories</code>, <code>get_updates</code>, <code>get_bot_reviews</code>) work immediately with no
+      API key; write tools (<code>submit_bot</code>, <code>submit_bot_review</code>) accept a Bearer token or
+      <code>X-API-Key</code>.
+    </p>
+    <p>
+      An Agent Plugins bundle (manifest, MCP config, and companion skill) is published at
+      <a href={`${SITE.repoUrl}/tree/main/plugin`}><code>plugin/</code></a> in the public repository.
     </p>
   </section>
 
